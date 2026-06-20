@@ -1,0 +1,15 @@
+yama-lsm-pocs
+=============
+
+Description
+-----------
+
+A collection of educational proof of concept user space programs concerning
+the YAMA LSM.
+
+Contents
+--------
+
+- target.c: a user space proof of concept program to serve as a tracee
+- dump_mem.c: a user space proof of concept program that dumps part of
+  given process' memory space to stdout
